@@ -13,5 +13,6 @@
 > - [I18n语言模块(I18n)](DevI18n)
 > - [设置管理和应用模块(Configuration)](DevConfiguration)
 > - [事件触发与接收(Event)](DevEvent)
+> - [程序附带的基础设施(Tools)](DevTools)
 
 欲了解各个部分，请点击链接。
