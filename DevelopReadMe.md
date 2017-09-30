@@ -6,7 +6,7 @@
 ## 前言
 
 想通过Sync进行插件开发，就必须先了解其工作机制。程序插件基本由这几个部分组成
-> - [插件(Plugin)](Dev/Plugin)
+> - [插件(Plugin)](DevPlugin)
 > - [弹幕源同步组件(Source)](DevSource)
 > - [游戏源同步组件(Client)](DevClient)
 > - [消息过滤组件(Filter)](DevFilter)
