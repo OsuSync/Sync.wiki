@@ -8,7 +8,7 @@
 SourceBase类成员列表
 
 | 类别 | 成员名称 | 类型 | 说明 |
-| --- | :-------: | :--: | ---: |
+| :---: | :-------: | :--: | :---: |
 | Property Get | Name | String | 获得源名称 |
 | Property Get | Author | String | 获得源作者 |
 | Property Get/Set | LiveID | String | 由程序管理的直播ID标识号 |
@@ -18,7 +18,7 @@ SourceBase类成员列表
 SourceBase类函数列表
 
 | 标识 | 函数签名 | 返回类型 | 说明 |
-| ----- | :-------: | :--: | ---: |
+| :-----: | :-------: | :--: | :---: |
 | Public | SourceBase(string Name, string Author) | .ctor | 初始化源的必备构造函数
 | Protected | RaiseEvent\<T>(T args) | void | 只供源本身使用的事件触发函数 |
 | Public abstract | Connect() | void | 当源连接时，由程序调用的函数 |
@@ -33,10 +33,10 @@ Source Base类是最基础的直播弹幕源实现，在实现中只有接收弹
 **SendableSource是SourceBase的继承实现，拥有SourceBase的全部功能**
 
 | 类别 | 成员名称 | 类型 | 说明 |
-| --- | :-------: | :--: | ---: |
+| :---: | :-------: | :--: | :---: |
 | Property Get/Private Set | SendStatus | Bool | 获得当前源是否能发送的状态信息 |
 
 | 标识 | 函数签名 | 返回类型 | 说明 |
-| ----- | :-------: | :--: | ---: |
+| :-----: | :-------: | :--: | :---: |
 | Public abstract | Login(string user, string password) | void | 用户在程序中做出让直播源登录的操作所调用的函数 |
 | Public abstract | Send(IMessageBase message) | void | 用户或Client需要弹幕源向目标网站发送弹幕的请求时所调用的函数 |
