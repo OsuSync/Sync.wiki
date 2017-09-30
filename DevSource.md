@@ -6,6 +6,7 @@
 ### SourceBase
 
 SourceBase类成员列表
+
 | 类别 | 成员名称 | 类型 | 说明 |
 | --- | :-------: | :--: | ---: |
 | Property Get | Name | String | 获得源名称 |
@@ -15,6 +16,7 @@ SourceBase类成员列表
 | Property Get/Protected Set | Status | SourceStatus | 获得或设置当前弹幕源的工作状态 |
 
 SourceBase类函数列表
+
 | 标识 | 函数签名 | 返回类型 | 说明 |
 | ----- | :-------: | :--: | ---: |
 | Public | SourceBase(string Name, string Author) | .ctor | 初始化源的必备构造函数
