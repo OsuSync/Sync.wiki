@@ -3,7 +3,7 @@ Welcome to the Sync wiki!
 
 ![SyncIcon](Sync/Resources/SyncIcon.ico)
 
-## [Releases下载](/releases) [使用帮助文档](ReadMe/UserGudie/README.md)  [插件仓库](https://github.com/Deliay/SyncPlugin)
+## [Releases下载](/releases) [使用帮助文档](UserReadMe)  [插件仓库](https://github.com/Deliay/SyncPlugin)
 [交流QQ群](https://jq.qq.com/?_wv=1027&k=5y2CVZ6) [Discord](https://discord.gg/KG86sWS)
 ----------------------------------
 Sync是一款同步弹幕到你的游戏中的工具~
@@ -30,4 +30,4 @@ Sync是一款同步弹幕到你的游戏中的工具~
 
 - 本软件实现了一套同步框架，开发者只需要将Sync.exe或者Sync工程引入您的插件工程中（插件必须编译为DLL，并放入Plugins才会被程序识别。）即可进行开发！
 
-> - 详见[开发指南](ReadMe/DevelopGuide/README.md)
+> - 详见[开发指南](DevelopReadMe.md)
