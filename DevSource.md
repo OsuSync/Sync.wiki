@@ -26,6 +26,8 @@ SourceBase类函数列表
 
 Source Base类是最基础的直播弹幕源实现，在实现中只有接收弹幕的功能，并不具备让程序识别，并将游戏中的弹幕发送到直播源中的功能。
 
+### SendableSource
+
 如果想实现具有发送功能的弹幕源（即可在游戏中通过Client向直播源发送弹幕/评论等讯息），你可以选择不继承SourceBase类，改为继承SendableSource类，这样，主程序就能识别这是一个“可以发送弹幕”的弹幕源了~
 
 **SendableSource是SourceBase的继承实现，拥有SourceBase的全部功能**
