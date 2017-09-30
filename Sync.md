@@ -27,4 +27,4 @@ Sync是一款同步弹幕到你的游戏中的工具~
 
 - 本软件实现了一套同步框架，开发者只需要将Sync.exe或者Sync工程引入您的插件工程中（插件必须编译为DLL，并放入Plugins才会被程序识别。）即可进行开发！
 
-> - 详见[开发指南](DevelopReadMe.md)
+> - 详见[开发指南](DevelopReadMe)
