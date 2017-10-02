@@ -3,6 +3,8 @@
 
 插件通过继承Plugin类实现，程序会根据类签名对在Plugins文件夹中的所有dll文件进行加载，但是只会对继承了Plugin类的类进行初始化。
 
+-----------------------
+
 ## 成员
 
 Plugin类成员及其成员函数
@@ -22,6 +24,8 @@ Plugin类成员及其成员函数
 | public virtual | OnDisable() | void | 当插件需要执行禁用操作时，被调用的函数 |
 | public virtual | OnEnable() | void | 当插件被程序识别并进行初始化时所调用的函数 |
 
+-----------------------
+
 ## EventBus事件
 
 ### · InitPluginEvent
@@ -31,7 +35,6 @@ Plugin类成员及其成员函数
 | :-: | :-:|
 | Plugin | 正在准备初始化的插件 |
 
------------------------
 ### · InitSourceEvent
 当程序准备Source（弹幕源）列表时，将SourceManager暴露给事件接收者，接收者可在此添加Source的实例。
 
@@ -76,6 +79,8 @@ Plugin类成员及其成员函数
 
 ### · ProgramReadyEvent
 当程序全部加载完成、并等待用户开始同步命令时触发的函数
+
+-----------------------
 
 
 ## 杂项
