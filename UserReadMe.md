@@ -21,7 +21,7 @@
 ### **NowPlaying**
 > **osu!游戏直播间!np命令支持**
 >
-> 该插件支持在直播间发送弹幕或评论 '?np'时，查询osu!正在播放的曲目，并向直播间反馈消息(需要直播源支持)
+> 该插件支持在直播间发送弹幕或评论 '?np'时，查询osu!正在播放的曲目，并向直播间反馈消息(需要直播源支持),在config.ini设置EnableAdvanceFeature=1,可以支持更多内容,并提供API接口来使用
 >
 >前置要求: DefaultPlugin
 
@@ -76,6 +76,7 @@
 > 配置文件由配置节、以及配置节下的系列键值对组成
 > 程序本身的配置节为[config]节，支持的配置项如下
 >
+> - **LoggerFile** Log日志输出文件路径,供开发人员查看及测试
 > - **Source** 设置直播弹幕源
 > - **Client** 设置初始化时使用的Client
 > - **Language** 设置程序运行时使用的语言
@@ -87,7 +88,7 @@
 #### OSUIRCBot(用于osu!的机器人)的配置节配置步骤
 > 1. 找到 **Default Plug-ins.DirectOSUIRCBot**
 > 
-> 2. 获取小号的IRC密码 <br> 在osu官网登录你小号的账号，然后在首页进入[IRC页面](https://osu.ppy.sh/p/irc)获取IRC密码(Server Password)。
+> 2. 获取账号(推荐小号)的IRC密码 <br> 在osu官网登录你小号的账号，然后在首页进入[IRC页面](https://osu.ppy.sh/p/irc)获取IRC密码(Server Password)。**自从Sync2.15版本开始用户可以用自己大号作为bot账号使用,其设置过程和小号相同.**
 >
 > 3. 使用配置文件配置Client或使用命令设置
 > <br> **IRCNick** : 要接收信息的大号,也就是你要正在玩的大号，直播源发来的信息将会发送到这个账号上
@@ -145,9 +146,7 @@
 如果成功的话你可以发现你的小号已经登录在IRC了
 ![success](images/c.png)
 
-这时候你可以测试是否流通了(其实不用
-![test](images/d.png)
-默认情况下，自己发送的消息会回流到irc，如刚才情况。如果想要禁止回流的话请在IRC里面输入`ban (你直播间ID名)`
+这时候你可以测试是否流通了,自从Sync2.15版本开始默认过滤回流,如果你使用旧版本且禁止回流,在IRC里面输入`ban (你直播间ID名)`
 
 
 ## 关闭Sync
