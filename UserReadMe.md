@@ -123,6 +123,21 @@
 > ![Cookies](images/e.png)
 >
 
+#### Twitch直播源的配置节配置步骤
+>   0. 先设置好IRC机器人的账号密码
+>
+>   1. 打开 **config.ini文件**
+>
+>   2. 找到 **Default Plug-ins.Twitch**
+>
+>   3. 设置 **HostChannelName** 为你的频道名
+> 
+>   4. 设置 **SOAuth**,点击[这里](http://twitchapps.com/tmi/)获取,或者在程序里面输入"sourcelogin"命令.
+>
+>   提示:获取SOAuth一般可以顺带支持游戏内容发送到直播间,无需额外设置
+>
+>   5. 现在你可以使用Twitch直播源了.
+
 ## 启用Sync
 如果已经配置好了，那么请在程序输入`start`指令.
 ![start](images/b.png)
